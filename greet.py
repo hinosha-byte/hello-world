@@ -1,5 +1,5 @@
-def greet(name, mesage="Hello"):
-    return f"{mesage}, {name}!"
+def greet(name, message="Hello"):
+    return f"{message}, {name}!"
 
 
 if __name__ == "__main__":
